@@ -1,6 +1,6 @@
  Tugas JavaScript Interaktif + GitHub Challenge
 
-Project ini dibuat untuk memenuhi challenge Git dan GitHub.
+Project ini dibuat untuk memenuhi challenge dari bapak dj Git dan GitHub.
 
 ## Fitur
 - Tombol untuk mengubah tema (light/dark mode)
