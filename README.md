@@ -3,9 +3,9 @@
 Project ini dibuat untuk memenuhi challenge dari bapak dj Git dan GitHub.
 
 ## Fitur
-- Tombol untuk mengubah tema (light/dark mode)
-- Tombol untuk memberikan sapaan ke pengguna
-- Manipulasi DOM sederhana dengan JavaScript
+1Tombol untuk mengubah tema (light/dark mode)
+2 Tombol untuk memberikan sapaan ke pengguna
+3 Manipulasi DOM sederhana dengan JavaScript
 
 ## Teknologi yang digunakan
 - HTML
