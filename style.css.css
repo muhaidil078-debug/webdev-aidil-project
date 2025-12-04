@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #2f3a45; /* abu gelap kebiruan */
+    background-color: #e6edf2; /* soft grey blue */
+    line-height: 1.6;
+    padding: 10px;
+    font-size: 16px;
+    padding-top: 20px;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+h1, h2, h3 {
+    color: #3a4f63; /* biru abu elegan */
+    line-height: 1.2;
+    margin-bottom: 0.5em;
+}
+
+p {
+    margin-bottom: 1em;
+    color: #4c5966; /* abu kebiruan lembut */
+    font-size: 1rem;
+}
+
+article {
+    background-color: #cfd9e2; /* light grey blue */
+    border: 1px solid #b8c5d1; /* abu-biru halus */
+    padding: 16px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    flex: 2;
+}
+
+aside {
+    flex: 1;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.grid-container .item {
+    background-color: #b8c7d3; /* biru abu pastel */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* === Responsive === */
+
+@media (max-width: 480px) {
+    body {
+        background-color: #d7e1ea; /* biru abu lebih lembut */
+    }
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    main {
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 768px) {
+    main {
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 1024px) {
+    main {
+        max-width: 1200px;
+        margin: auto;
+    }
+    body {
+        font-size: 18px;
+    }
+    .grid-container {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+}
+/* Header berubah warna saat hover */
+header:hover {
+    background-color: #9ae5df; /* soft toska aesthetic */
+    transition: background-color 0.3s ease;
+}
+
+/* Ukuran font navbar (default) */
+nav ul {
+    font-size: 18px;
+    transition: font-size 0.3s ease;
+    color: #0f6f6a; /* darker toska biar kontras */
+}
